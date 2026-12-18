@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- Віддається сервером (і хостингами на кшталт Netlify/GitHub Pages) для неіснуючих адрес зі статусом 404.
+     <base href="/"> потрібен, щоб відносні шляхи працювали на будь-якій глибині URL. -->
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <base href="/" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>404 — сторінку не знайдено · MOKO</title>
+    <meta name="description" content="MOKO — креативна digital-агенція з Києва: стратегії, SMM, дизайн, відео, інфлюенс- і performance-маркетинг." />
+    <meta name="theme-color" content="#535aca" />
+    <meta property="og:site_name" content="MOKO" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta property="og:title" content="Digital Agency — MOKO" />
+    <meta property="og:description" content="MOKO — креативна digital-агенція з Києва: стратегії, SMM, дизайн, відео, інфлюенс- і performance-маркетинг." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/store.js"></script>
+    <script defer src="js/views.js"></script>
+    <script defer src="js/auth.js"></script>
+    <script defer src="js/hero3d.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти до змісту</a>
+
+    <header class="site-header" id="top">
+      <div class="container header__inner">
+        <a class="logo" aria-label="MOKO — на головну" href="index.html">
+          <svg viewBox="0 0 528 170" width="112" fill="none" stroke="currentColor" stroke-width="30" aria-hidden="true">
+            <path d="M16 169V57m0 51q0-39 35-39t35 39v61-61q0-39 35-39t35 39v61M324 1v168m0-51 64-63m-45 45 61 60" />
+            <circle cx="238" cy="112" r="43" />
+            <circle cx="469" cy="112" r="43" />
+          </svg>
+        </a>
+        <nav id="site-nav" class="site-nav" aria-label="Головне меню">
+          <a href="index.html?page=cases" data-nav="cases">Кейси</a>
+          <a href="index.html?page=services" data-nav="services">Послуги</a>
+          <a href="index.html?page=about" data-nav="about">Агенція</a>
+          <a href="index.html?page=contact" data-nav="contact">Контакти</a>
+          <div class="nav-account" id="nav-account"></div>
+        </nav>
+        <div class="header__actions">
+          <div class="account-slot" id="account-slot"></div>
+          <a class="pill pill--light header__brief" href="index.html?page=brief"
+            ><span class="header__brief-long">Заповнити бриф</span><span class="header__brief-short">Бриф</span> <b aria-hidden="true">↗</b></a
+          >
+          <button class="menu-btn" id="menu" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <noscript>
+        <section class="section container">
+          <h1>MOKO<em>.</em></h1>
+          <p>Для роботи сайту потрібен JavaScript. Напишіть нам: <a href="mailto:info@moko.digital">info@moko.digital</a></p>
+        </section>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <nav class="footer__nav" aria-label="Карта сайту">
+          <a href="index.html">Головна</a><a href="index.html?page=cases">Кейси</a><a href="index.html?page=services">Послуги</a
+          ><a href="index.html?page=about">Агенція</a><a href="index.html?page=faq">FAQ</a><a href="index.html?page=brief">Бриф</a
+          ><a href="index.html?page=contact">Контакти</a><a href="index.html?page=account">Кабінет</a>
+        </nav>
+        <hr />
+        <p class="footer__meta">
+          <span>© MOKO Agency · Демо</span>
+          <a href="https://www.instagram.com/moko.digital/" rel="noopener" target="_blank">Instagram ↗</a>
+          <a href="https://www.facebook.com/moko.digital" rel="noopener" target="_blank">Facebook ↗</a>
+          <a href="#">Нагору ↑</a>
+        </p>
+      </div>
+    </footer>
+
+    <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  </body>
+</html>
